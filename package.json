@@ -1,6 +1,6 @@
 {
   "name": "tsr-themes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-FOUC theming for TanStack Start & TanStack Router — ScriptOnce SSR, Cookie SSR helpers, multi-attribute sync, and scoped themes.",
   "license": "MIT",
   "author": "Zack <heyloyep@gmail.com> (https://github.com/loyep)",
