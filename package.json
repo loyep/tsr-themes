@@ -1,0 +1,86 @@
+{
+  "name": "tsr-themes",
+  "version": "0.1.0",
+  "description": "Zero-FOUC theming for TanStack Start & TanStack Router — ScriptOnce SSR, Cookie SSR helpers, multi-attribute sync, and scoped themes.",
+  "license": "MIT",
+  "author": "Zack <heyloyep@gmail.com> (https://github.com/loyep)",
+  "homepage": "https://www.npmjs.com/package/tsr-themes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loyep/tsr-themes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/loyep/tsr-themes/issues"
+  },
+  "keywords": [
+    "tsr-themes",
+    "tanstack-start",
+    "tanstack-router",
+    "themes",
+    "dark-mode",
+    "next-themes",
+    "react",
+    "react-19",
+    "ssr",
+    "fouc",
+    "tailwind",
+    "scoped-theme"
+  ],
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    },
+    "./tailwind.css": "./dist/tailwind.css"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsdown && cp src/tailwind.css dist/tailwind.css",
+    "build:playground": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun run build && bun tests/package.mjs",
+    "check": "bun run typecheck && bun run build && bun run build:playground && bun run test",
+    "release": "node scripts/release.mjs",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@tanstack/react-router": "^1.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-router": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@tanstack/react-router": "1.170.46",
+    "@types/node": "^22.0.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright": "1.65.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tsdown": "0.23.8",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}
