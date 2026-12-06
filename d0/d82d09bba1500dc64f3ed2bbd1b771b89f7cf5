@@ -1,0 +1,60 @@
+.github/workflows/ci.yml
+  h_f0766e80fd3864 1-29
+.github/workflows/publish.yml
+  h_f0766e80fd3864 1-55
+.gitignore
+  h_f0766e80fd3864 1-5
+LICENSE
+  h_f0766e80fd3864 1-9
+README.md
+  h_f0766e80fd3864 1-215
+bun.lock
+  h_f0766e80fd3864 1-247
+package.json
+  h_f0766e80fd3864 1-86
+playground/App.tsx
+  h_f0766e80fd3864 1-94
+playground/index.html
+  h_f0766e80fd3864 1-12
+playground/main.tsx
+  h_f0766e80fd3864 1-10
+playground/styles.css
+  h_f0766e80fd3864 1-104
+scripts/release.mjs
+  h_f0766e80fd3864 1-35
+src/index.ts
+  h_f0766e80fd3864 1-23
+src/observe-theme.ts
+  h_f0766e80fd3864 1-21
+src/server.ts
+  h_f0766e80fd3864 1-152
+src/tailwind.css
+  h_f0766e80fd3864 1-12
+src/theme-provider.tsx
+  h_f0766e80fd3864 1-376
+src/theme-scope.tsx
+  h_f0766e80fd3864 1-68
+src/types.ts
+  h_f0766e80fd3864 1-91
+tests/consumer.tsx
+  h_f0766e80fd3864 1-96
+tests/package.mjs
+  h_f0766e80fd3864 1-295
+tsconfig.json
+  h_f0766e80fd3864 1-16
+tsdown.config.ts
+  h_f0766e80fd3864 1-11
+vite.config.ts
+  h_f0766e80fd3864 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "d0d82d09bba1500dc64f3ed2bbd1b771b89f7cf5",
+  "prompts": {},
+  "humans": {
+    "h_f0766e80fd3864": {
+      "author": "Zack <heyloyep@gmail.com>"
+    }
+  }
+}
